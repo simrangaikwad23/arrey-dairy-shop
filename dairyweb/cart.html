@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dairy Products — Arrey Dairy Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <div class="logo">Arrey Dairy Shop</div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="beverages.html">Beverages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge"><span id="cart-count">0</span></span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h2>Your Cart</h2>
+    <div id="cart-items">
+      <!-- JS will render cart contents here -->
+    </div>
+    <div class="order-form">
+      <h3>Delivery Details</h3>
+      <form onsubmit="submitOrder(event)">
+        <label for="cust-name">Name</label>
+        <input type="text" id="cust-name" required>
+
+        <label for="cust-phone">Phone</label>
+        <input type="text" id="cust-phone" required>
+
+        <label for="cust-address">Address</label>
+        <textarea id="cust-address" rows="3" required></textarea>
+
+        <button type="submit" class="btn">Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>Address: 123 Dairy Lane, Milk City, State, Country</p>
+      <p>Contact: +91 99999 99999 | email@example.com</p>
+    </div>
+  </footer>
+</body>
+</html>

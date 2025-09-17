@@ -1,0 +1,64 @@
+<!-- dairy.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dairy Products — Arrey Dairy Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <div class="logo">Arrey Dairy Shop</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="beverages.html">Beverages</a></li>
+          <li><a href="dairy.html">Dairy Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge"><span id="cart-count">0</span></span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h2>Dairy Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/milk.jpg" alt="Milk">
+        <div class="info">
+          <h4>Milk</h4>
+          <p class="price">₹ 50</p>
+          <button onclick="addToCart({id:'milk', name:'Milk', price:50})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/paneer.jpg" alt="Paneer">
+        <div class="info">
+          <h4>Paneer</h4>
+          <p class="price">₹ 180</p>
+          <button onclick="addToCart({id:'paneer', name:'Paneer', price:180})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/ghee.jpg" alt="Ghee">
+        <div class="info">
+          <h4>Ghee</h4>
+          <p class="price">₹ 250</p>
+          <button onclick="addToCart({id:'ghee', name:'Ghee', price:250})">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>Address: 123 Dairy Lane, Milk City, State, Country</p>
+      <p>Contact: +91 99999 99999 | email@example.com</p>
+    </div>
+  </footer>
+</body>
+</html>

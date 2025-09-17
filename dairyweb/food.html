@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dairy Products — Arrey Dairy Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <div class="logo">Arrey Dairy Shop</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="beverages.html">Beverages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge"><span id="cart-count">0</span></span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h2>Food Menu</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/roti.jpg" alt="Roti">
+        <div class="info">
+          <h4>Roti</h4>
+          <p class="price">₹ 20</p>
+          <button onclick="addToCart({id:'roti', name:'Roti', price:20})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/gobi.jpg" alt="Gobi Sabji">
+        <div class="info">
+          <h4>Gobi Sabji</h4>
+          <p class="price">₹ 60</p>
+          <button onclick="addToCart({id:'gobi', name:'Gobi Sabji', price:60})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/masoor_dal.jpg" alt="Masoor Dal">
+        <div class="info">
+          <h4>Masoor Dal</h4>
+          <p class="price">₹ 90</p>
+          <button onclick="addToCart({id:'masoor', name:'Masoor Dal', price:90})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/dal_tadka.jpg" alt="Dal Tadka">
+        <div class="info">
+          <h4>Dal Tadka</h4>
+          <p class="price">₹ 100</p>
+          <button onclick="addToCart({id:'tadka', name:'Dal Tadka', price:100})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/rice.jpg" alt="Rice">
+        <div class="info">
+          <h4>Rice</h4>
+          <p class="price">₹ 50</p>
+          <button onclick="addToCart({id:'rice', name:'Rice', price:50})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/potato_sabji.jpg" alt="Potato Sabji">
+        <div class="info">
+          <h4>Potato Sabji</h4>
+          <p class="price">₹ 55</p>
+          <button onclick="addToCart({id:'potato', name:'Potato Sabji', price:55})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/papad.jpg" alt="Papad">
+        <div class="info">
+          <h4>Papad</h4>
+          <p class="price">₹ 10</p>
+          <button onclick="addToCart({id:'papad', name:'Papad', price:10})">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>Address: 123 Dairy Lane, Milk City, State, Country</p>
+      <p>Contact: +91 99999 99999 | email@example.com</p>
+    </div>
+  </footer>
+</body>
+</html>

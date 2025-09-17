@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dairy Products — Arrey Dairy Shop</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <div class="logo">Arrey Dairy Shop</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="food.html">Food</a></li>
+          <li><a href="beverages.html">Beverages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart <span class="cart-badge"><span id="cart-count">0</span></span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Fresh Dairy & Analogues, Delivered Fresh to You</h1>
+  </section>
+
+  <div class="container">
+    <div class="search-bar">
+      <input type="text" placeholder="Search for items, e.g. Roti, Lassi...">
+      <button>Search</button>
+    </div>
+
+    <h2>Popular Picks</h2>
+    <div class="product-grid">
+      <!-- Sample cards; replace srcs with real images -->
+      <div class="product-card">
+        <img src="images/roti.jpg" alt="Roti">
+        <div class="info">
+          <h4>Roti</h4>
+          <p class="price">₹ 20</p>
+          <button onclick="addToCart({id:'roti', name:'Roti', price:20})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/lassi.jpg" alt="Lassi">
+        <div class="info">
+          <h4>Lassi</h4>
+          <p class="price">₹ 35</p>
+          <button onclick="addToCart({id:'lassi', name:'Lassi', price:35})">Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="images/gobi.jpg" alt="Gobi Sabji">
+        <div class="info">
+          <h4>Gobi Sabji</h4>
+          <p class="price">₹ 60</p>
+          <button onclick="addToCart({id:'gobi', name:'Gobi Sabji', price:60})">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>Address: 123 Dairy Lane, Milk City, State, Country</p>
+      <p>Contact: +91 99999 99999 | email@example.com</p>
+    </div>
+  </footer>
+</body>
+</html>
